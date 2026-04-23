@@ -1,0 +1,185 @@
+/* This is an optional body style to provide a background for the page */
+body {
+    background-color: #e0e6eb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+marquee {
+    direction: right;
+    height: 50px;
+
+    font-size: 40px;
+    background-color: rgb(179, 62, 62);
+}
+
+.fast { 
+    background-color: #9ca3af;
+}
+
+/* Header */
+header{
+background: linear-gradient(to right,#000,#444);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+header p{
+margin:5px;
+color:#ccc;
+}
+
+/* Menu */
+nav{
+background:#333;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:rgb(243, 231, 231);
+margin:0 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+
+/* === Grid Container for the Cards === */
+.cards-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+/* === Product Card w/ Discount Styles === */
+.pdc-card {
+    --pdc-card-radius: 12px;
+    --pdc-card-shadow: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -2px rgba(0,0,0,0.07);
+
+    position: relative; /* Context for the discount tag */
+    background-color: #ffffff;
+    border-radius: var(--pdc-card-radius);
+    box-shadow: var(--pdc-card-shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.pdc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+}
+
+.pdc-card a.pdc-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Discount Tag */
+.pdc-discount-tag {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: #dc2626; /* Red */
+    color: #ffffff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    font-size: 1rem;
+    font-weight: 600;
+    z-index: 10;
+}
+
+/* Image container */
+.pdc-card-image-container {
+    position: relative;
+    background-color: #f3f4f6;
+}
+
+.pdc-card-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Product details */
+.pdc-card-content {
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Pushes footer to the bottom */
+}
+
+.pdc-card-category {
+    font-size: 0.8rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.pdc-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Price and Action button footer */
+.pdc-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid #f3f4f6;
+    margin-top: 1rem;
+}
+
+.pdc-price-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pdc-sale-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #be123c; /* A darker red */
+}
+
+.pdc-original-price {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.pdc-cta {
+    background-color: #1f2937;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.pdc-cta:hover {
+    background-color: #374151;
+}
+
+
+
+
